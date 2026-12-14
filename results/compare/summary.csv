@@ -1,0 +1,5 @@
+dataset,set,IS,FID,class_entropy,cls_conf,min_class_frac,max_class_frac,classifier_test_acc,train_minutes
+MNIST,real test set,9.7361,1.6557,0.9992,0.9918,0.0890,0.1137,0.9905,67.9
+MNIST,DCGAN final,7.5750,62.5229,0.9824,0.9090,0.0465,0.1397,0.9905,67.9
+Fashion-MNIST,real test set,7.8987,0.3710,0.9996,0.9139,0.0930,0.1067,0.9132,68.3
+Fashion-MNIST,DCGAN final,5.6500,47.1158,0.9941,0.7895,0.0670,0.1280,0.9132,68.3

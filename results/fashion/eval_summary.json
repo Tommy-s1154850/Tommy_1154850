@@ -1,0 +1,36 @@
+{
+  "dataset": "fashion",
+  "classifier_test_acc": 0.9132000207901001,
+  "n_generated": 10000,
+  "real_test": {
+    "cls_conf": 0.9139041433244943,
+    "class_entropy": 0.9996299137041186,
+    "IS": 7.898713965075844,
+    "FID": 0.3710454921054349,
+    "min_class_frac": 0.093,
+    "max_class_frac": 0.1067
+  },
+  "final": {
+    "cls_conf": 0.7894992924958467,
+    "class_entropy": 0.9941489634147332,
+    "IS": 5.650024626904655,
+    "FID": 47.1157577852118,
+    "min_class_frac": 0.067,
+    "max_class_frac": 0.128
+  },
+  "final_class_fraction": {
+    "T-shirt": 0.0883,
+    "Trouser": 0.0992,
+    "Pullover": 0.1022,
+    "Dress": 0.1102,
+    "Coat": 0.0862,
+    "Sandal": 0.067,
+    "Shirt": 0.0953,
+    "Sneaker": 0.1107,
+    "Bag": 0.128,
+    "Boot": 0.1129
+  },
+  "nn_l2_generated": 8.621542930603027,
+  "nn_l2_real_test": 6.075443744659424,
+  "best_epoch_by_FID": 10
+}
