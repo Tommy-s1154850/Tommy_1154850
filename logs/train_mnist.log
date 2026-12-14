@@ -1,0 +1,94 @@
+Namespace(dataset='mnist', dataroot='./data', imageSize=32, batchSize=128, nz=100, ngf=64, ndf=64, niter=10, lr=0.0002, beta1=0.5, manualSeed=1, outf='results/mnist', threads=1, accel=False, max_iters=0, log_every=100)
+Using device: cpu
+Loaded mnist: (60000, 1, 32, 32)  range=[-1.00, 1.00]
+Generator(
+  (main): Sequential(
+    (0): ConvTranspose2d(100, 256, kernel_size=(4, 4), stride=(1, 1), bias=False)
+    (1): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    (2): ReLU(inplace=True)
+    (3): ConvTranspose2d(256, 128, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1), bias=False)
+    (4): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    (5): ReLU(inplace=True)
+    (6): ConvTranspose2d(128, 64, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1), bias=False)
+    (7): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    (8): ReLU(inplace=True)
+    (9): ConvTranspose2d(64, 1, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1), bias=False)
+    (10): Tanh()
+  )
+)
+Discriminator(
+  (main): Sequential(
+    (0): Conv2d(1, 64, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1), bias=False)
+    (1): LeakyReLU(negative_slope=0.2, inplace=True)
+    (2): Conv2d(64, 128, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1), bias=False)
+    (3): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    (4): LeakyReLU(negative_slope=0.2, inplace=True)
+    (5): Conv2d(128, 256, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1), bias=False)
+    (6): BatchNorm2d(256, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+    (7): LeakyReLU(negative_slope=0.2, inplace=True)
+    (8): Conv2d(256, 1, kernel_size=(4, 4), stride=(1, 1), bias=False)
+    (9): Sigmoid()
+  )
+)
+#params  G=1,066,880  D=661,248
+[0/10][0/469] Loss_D: 1.6796 Loss_G: 1.4242 D(x): 0.4942 D(G(z)): 0.5638 / 0.2772  (1s)
+[0/10][100/469] Loss_D: 0.2455 Loss_G: 2.5156 D(x): 0.8398 D(G(z)): 0.0327 / 0.1064  (92s)
+[0/10][200/469] Loss_D: 0.4742 Loss_G: 2.2207 D(x): 0.7055 D(G(z)): 0.0624 / 0.1397  (185s)
+[0/10][300/469] Loss_D: 0.2090 Loss_G: 2.5901 D(x): 0.8592 D(G(z)): 0.0445 / 0.0928  (281s)
+[0/10][400/469] Loss_D: 0.6287 Loss_G: 0.9061 D(x): 0.8476 D(G(z)): 0.3086 / 0.4602  (371s)
+== epoch 1 done: loss_D=0.3794, loss_G=3.4874, D_x=0.8808, D_G_z1=0.1282, D_G_z2=0.0747, elapsed_sec=433.0228
+[1/10][0/469] Loss_D: 0.1363 Loss_G: 3.2884 D(x): 0.9375 D(G(z)): 0.0660 / 0.0481  (434s)
+[1/10][100/469] Loss_D: 0.1762 Loss_G: 2.9767 D(x): 0.9473 D(G(z)): 0.1105 / 0.0639  (522s)
+[1/10][200/469] Loss_D: 0.2638 Loss_G: 2.0534 D(x): 0.8304 D(G(z)): 0.0630 / 0.1540  (637s)
+[1/10][300/469] Loss_D: 0.3110 Loss_G: 1.5949 D(x): 0.7867 D(G(z)): 0.0499 / 0.2367  (774s)
+[1/10][400/469] Loss_D: 0.4743 Loss_G: 1.5331 D(x): 0.7375 D(G(z)): 0.1213 / 0.2490  (856s)
+== epoch 2 done: loss_D=0.5205, loss_G=2.5599, D_x=0.8302, D_G_z1=0.1678, D_G_z2=0.1428, elapsed_sec=911.6198
+[2/10][0/469] Loss_D: 0.6123 Loss_G: 1.7388 D(x): 0.7518 D(G(z)): 0.2436 / 0.2081  (912s)
+[2/10][100/469] Loss_D: 0.4022 Loss_G: 2.1407 D(x): 0.8731 D(G(z)): 0.2165 / 0.1386  (995s)
+[2/10][200/469] Loss_D: 0.2880 Loss_G: 2.5341 D(x): 0.8375 D(G(z)): 0.0904 / 0.0987  (1077s)
+[2/10][300/469] Loss_D: 0.2945 Loss_G: 2.9676 D(x): 0.9478 D(G(z)): 0.2037 / 0.0633  (1162s)
+[2/10][400/469] Loss_D: 0.3200 Loss_G: 2.3301 D(x): 0.8740 D(G(z)): 0.1577 / 0.1239  (1253s)
+== epoch 3 done: loss_D=0.5227, loss_G=2.2683, D_x=0.8106, D_G_z1=0.1886, D_G_z2=0.1644, elapsed_sec=1311.5297
+[3/10][0/469] Loss_D: 0.2648 Loss_G: 2.6832 D(x): 0.8986 D(G(z)): 0.1357 / 0.0888  (1312s)
+[3/10][100/469] Loss_D: 0.2707 Loss_G: 2.8502 D(x): 0.9068 D(G(z)): 0.1486 / 0.0722  (1393s)
+[3/10][200/469] Loss_D: 0.2927 Loss_G: 2.0756 D(x): 0.8071 D(G(z)): 0.0591 / 0.1504  (1481s)
+[3/10][300/469] Loss_D: 0.2040 Loss_G: 2.2335 D(x): 0.8804 D(G(z)): 0.0649 / 0.1370  (1570s)
+[3/10][400/469] Loss_D: 1.0144 Loss_G: 2.2708 D(x): 0.8293 D(G(z)): 0.4983 / 0.1297  (1658s)
+== epoch 4 done: loss_D=0.5265, loss_G=2.3907, D_x=0.8139, D_G_z1=0.1849, D_G_z2=0.1593, elapsed_sec=1718.8324
+[4/10][0/469] Loss_D: 0.1993 Loss_G: 2.4321 D(x): 0.8865 D(G(z)): 0.0686 / 0.1163  (1720s)
+[4/10][100/469] Loss_D: 0.2203 Loss_G: 3.6217 D(x): 0.9355 D(G(z)): 0.1346 / 0.0357  (1813s)
+[4/10][200/469] Loss_D: 1.0602 Loss_G: 0.8657 D(x): 0.4098 D(G(z)): 0.0385 / 0.4678  (1910s)
+[4/10][300/469] Loss_D: 0.9282 Loss_G: 2.4017 D(x): 0.8298 D(G(z)): 0.4700 / 0.1196  (2001s)
+[4/10][400/469] Loss_D: 0.1835 Loss_G: 2.5974 D(x): 0.9049 D(G(z)): 0.0741 / 0.0994  (2091s)
+== epoch 5 done: loss_D=0.4283, loss_G=2.7445, D_x=0.8472, D_G_z1=0.1515, D_G_z2=0.1264, elapsed_sec=2151.9006
+[5/10][0/469] Loss_D: 0.6041 Loss_G: 5.4975 D(x): 0.9816 D(G(z)): 0.4068 / 0.0059  (2153s)
+[5/10][100/469] Loss_D: 0.3106 Loss_G: 2.8276 D(x): 0.9084 D(G(z)): 0.1785 / 0.0847  (2239s)
+[5/10][200/469] Loss_D: 0.1712 Loss_G: 4.0196 D(x): 0.9705 D(G(z)): 0.1259 / 0.0249  (2324s)
+[5/10][300/469] Loss_D: 0.3941 Loss_G: 3.8983 D(x): 0.9846 D(G(z)): 0.2832 / 0.0298  (2414s)
+[5/10][400/469] Loss_D: 0.1225 Loss_G: 3.9291 D(x): 0.9662 D(G(z)): 0.0791 / 0.0290  (2505s)
+== epoch 6 done: loss_D=0.3664, loss_G=3.1554, D_x=0.8731, D_G_z1=0.1263, D_G_z2=0.1006, elapsed_sec=2565.2752
+[6/10][0/469] Loss_D: 0.5946 Loss_G: 1.9847 D(x): 0.7543 D(G(z)): 0.2211 / 0.1856  (2566s)
+[6/10][100/469] Loss_D: 0.1460 Loss_G: 2.5736 D(x): 0.8855 D(G(z)): 0.0148 / 0.1093  (2660s)
+[6/10][200/469] Loss_D: 0.1039 Loss_G: 4.0242 D(x): 0.9561 D(G(z)): 0.0529 / 0.0286  (2745s)
+[6/10][300/469] Loss_D: 0.1950 Loss_G: 2.5795 D(x): 0.9083 D(G(z)): 0.0846 / 0.1108  (2823s)
+[6/10][400/469] Loss_D: 0.0797 Loss_G: 3.4855 D(x): 0.9534 D(G(z)): 0.0301 / 0.0431  (2904s)
+== epoch 7 done: loss_D=0.2434, loss_G=3.5925, D_x=0.9169, D_G_z1=0.0833, D_G_z2=0.0639, elapsed_sec=2958.1049
+[7/10][0/469] Loss_D: 0.0629 Loss_G: 3.9313 D(x): 0.9557 D(G(z)): 0.0163 / 0.0311  (2959s)
+[7/10][100/469] Loss_D: 1.1840 Loss_G: 0.8035 D(x): 0.4802 D(G(z)): 0.2984 / 0.4782  (3038s)
+[7/10][200/469] Loss_D: 0.1237 Loss_G: 2.9047 D(x): 0.9084 D(G(z)): 0.0224 / 0.0809  (3120s)
+[7/10][300/469] Loss_D: 0.1546 Loss_G: 2.4852 D(x): 0.8907 D(G(z)): 0.0307 / 0.1225  (3202s)
+[7/10][400/469] Loss_D: 0.0740 Loss_G: 4.6036 D(x): 0.9720 D(G(z)): 0.0431 / 0.0160  (3283s)
+== epoch 8 done: loss_D=0.4601, loss_G=3.2953, D_x=0.8614, D_G_z1=0.1371, D_G_z2=0.1106, elapsed_sec=3336.2486
+[8/10][0/469] Loss_D: 0.6346 Loss_G: 2.1752 D(x): 0.7482 D(G(z)): 0.2410 / 0.1511  (3337s)
+[8/10][100/469] Loss_D: 0.0476 Loss_G: 4.5283 D(x): 0.9782 D(G(z)): 0.0245 / 0.0164  (3415s)
+[8/10][200/469] Loss_D: 0.0414 Loss_G: 4.1258 D(x): 0.9756 D(G(z)): 0.0160 / 0.0235  (3492s)
+[8/10][300/469] Loss_D: 0.0633 Loss_G: 4.3262 D(x): 0.9794 D(G(z)): 0.0402 / 0.0211  (3572s)
+[8/10][400/469] Loss_D: 0.0567 Loss_G: 4.5626 D(x): 0.9903 D(G(z)): 0.0446 / 0.0161  (3652s)
+== epoch 9 done: loss_D=0.1914, loss_G=3.9313, D_x=0.9350, D_G_z1=0.0655, D_G_z2=0.0502, elapsed_sec=3705.3674
+[9/10][0/469] Loss_D: 0.0903 Loss_G: 4.7032 D(x): 0.9198 D(G(z)): 0.0031 / 0.0165  (3706s)
+[9/10][100/469] Loss_D: 0.0340 Loss_G: 4.7256 D(x): 0.9763 D(G(z)): 0.0092 / 0.0148  (3786s)
+[9/10][200/469] Loss_D: 0.0253 Loss_G: 4.8547 D(x): 0.9908 D(G(z)): 0.0158 / 0.0121  (3866s)
+[9/10][300/469] Loss_D: 0.0227 Loss_G: 5.2165 D(x): 0.9845 D(G(z)): 0.0068 / 0.0094  (3943s)
+[9/10][400/469] Loss_D: 0.8594 Loss_G: 1.4462 D(x): 0.6778 D(G(z)): 0.3237 / 0.2748  (4021s)
+== epoch 10 done: loss_D=0.4334, loss_G=3.7745, D_x=0.8751, D_G_z1=0.1234, D_G_z2=0.1079, elapsed_sec=4074.0137
+Finished in 67.9 min -> results/mnist

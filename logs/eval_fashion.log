@@ -1,0 +1,50 @@
+[classifier fashion] epoch 1/3 test acc=0.8863
+[classifier fashion] epoch 2/3 test acc=0.8988
+[classifier fashion] epoch 3/3 test acc=0.9132
+real test set: {'cls_conf': 0.9139041433244943, 'class_entropy': 0.9996299137041186, 'IS': 7.898713965075844, 'FID': 0.3710454921054349, 'min_class_frac': 0.093, 'max_class_frac': 0.1067}
+epoch   1: cls_conf=0.6577, class_entropy=0.9107, IS=3.3788, FID=261.2253, min_class_frac=0.0452, max_class_frac=0.2317
+epoch   2: cls_conf=0.7213, class_entropy=0.9913, IS=4.6506, FID=122.1389, min_class_frac=0.0628, max_class_frac=0.1316
+epoch   3: cls_conf=0.7409, class_entropy=0.9753, IS=4.8199, FID=93.7731, min_class_frac=0.0540, max_class_frac=0.1810
+epoch   4: cls_conf=0.7718, class_entropy=0.9905, IS=5.3354, FID=68.9686, min_class_frac=0.0555, max_class_frac=0.1298
+epoch   5: cls_conf=0.7763, class_entropy=0.9986, IS=5.4890, FID=52.5070, min_class_frac=0.0891, max_class_frac=0.1127
+epoch   6: cls_conf=0.7792, class_entropy=0.9965, IS=5.5002, FID=52.8785, min_class_frac=0.0764, max_class_frac=0.1239
+epoch   7: cls_conf=0.7843, class_entropy=0.9946, IS=5.5464, FID=54.0127, min_class_frac=0.0778, max_class_frac=0.1230
+epoch   8: cls_conf=0.7805, class_entropy=0.9966, IS=5.5386, FID=49.6511, min_class_frac=0.0782, max_class_frac=0.1153
+epoch   9: cls_conf=0.7834, class_entropy=0.9916, IS=5.4961, FID=53.7303, min_class_frac=0.0709, max_class_frac=0.1345
+epoch  10: cls_conf=0.7895, class_entropy=0.9941, IS=5.6500, FID=47.1158, min_class_frac=0.0670, max_class_frac=0.1280
+{
+  "dataset": "fashion",
+  "classifier_test_acc": 0.9132000207901001,
+  "n_generated": 10000,
+  "real_test": {
+    "cls_conf": 0.9139041433244943,
+    "class_entropy": 0.9996299137041186,
+    "IS": 7.898713965075844,
+    "FID": 0.3710454921054349,
+    "min_class_frac": 0.093,
+    "max_class_frac": 0.1067
+  },
+  "final": {
+    "cls_conf": 0.7894992924958467,
+    "class_entropy": 0.9941489634147332,
+    "IS": 5.650024626904655,
+    "FID": 47.1157577852118,
+    "min_class_frac": 0.067,
+    "max_class_frac": 0.128
+  },
+  "final_class_fraction": {
+    "T-shirt": 0.0883,
+    "Trouser": 0.0992,
+    "Pullover": 0.1022,
+    "Dress": 0.1102,
+    "Coat": 0.0862,
+    "Sandal": 0.067,
+    "Shirt": 0.0953,
+    "Sneaker": 0.1107,
+    "Bag": 0.128,
+    "Boot": 0.1129
+  },
+  "nn_l2_generated": 8.621542930603027,
+  "nn_l2_real_test": 6.075443744659424,
+  "best_epoch_by_FID": 10
+}
