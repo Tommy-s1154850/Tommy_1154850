@@ -1,0 +1,9 @@
+# 資料集（執行時 torchvision 會自動下載）
+data/
+# 每個 epoch 的 Generator 權重（每個約 4 MB，執行 dcgan_experiments.py 會重新產生）
+results/*/checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
